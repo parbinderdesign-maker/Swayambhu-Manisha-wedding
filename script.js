@@ -1,3 +1,46 @@
-const detailsBtn=document.getElementById('detailsBtn');detailsBtn.addEventListener('click',()=>document.getElementById('details').scrollIntoView({behavior:'smooth'}));const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-// Optional gentle bell-like ambience, started only after the visitor taps the music button.
-let audioCtx=null,osc=null,gain=null,playing=false;const musicBtn=document.getElementById('musicToggle');musicBtn.addEventListener('click',()=>{if(!playing){audioCtx=new(window.AudioContext||window.webkitAudioContext)();gain=audioCtx.createGain();gain.gain.value=.018;gain.connect(audioCtx.destination);osc=audioCtx.createOscillator();osc.type='sine';osc.frequency.value=523.25;osc.connect(gain);osc.start();playing=true;musicBtn.textContent='Ⅱ';}else{if(osc)osc.stop();if(audioCtx)audioCtx.close();playing=false;musicBtn.textContent='♫';}});
+const detailsBtn = document.getElementById('detailsBtn');
+const music = document.getElementById('weddingMusic');
+const musicBtn = document.getElementById('musicToggle');
+let musicStarted = false;
+
+detailsBtn.addEventListener('click', () => {
+  document.getElementById('details').scrollIntoView({ behavior: 'smooth' });
+  // A visitor's tap/click allows browsers to start audio.
+  if (!musicStarted) playMusic();
+});
+
+const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+  if (entry.isIntersecting) {
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+  }
+}), { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+async function playMusic() {
+  try {
+    music.volume = 0.45;
+    await music.play();
+    musicStarted = true;
+    musicBtn.textContent = 'Ⅱ';
+    musicBtn.setAttribute('aria-label', 'Pause wedding music');
+    musicBtn.title = 'Pause wedding music';
+    musicBtn.classList.add('is-playing');
+  } catch (error) {
+    // Some browsers require an explicit tap on the music button.
+    musicBtn.textContent = '♫';
+  }
+}
+
+function pauseMusic() {
+  music.pause();
+  musicBtn.textContent = '♫';
+  musicBtn.setAttribute('aria-label', 'Play wedding music');
+  musicBtn.title = 'Play wedding music';
+  musicBtn.classList.remove('is-playing');
+}
+
+musicBtn.addEventListener('click', () => {
+  if (music.paused) playMusic();
+  else pauseMusic();
+});
