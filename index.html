@@ -8,28 +8,32 @@
   <meta name="description" content="A wedding invitation for Swayambhu and Manisha in Pokhara, Nepal.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="locked">
+  <div class="language-switcher" role="group" aria-label="Choose language">
+    <button type="button" class="language-option active" data-language="en" aria-pressed="true">English</button>
+    <button type="button" class="language-option" data-language="ne" aria-pressed="false">नेपाली</button>
+  </div>
   <!-- Envelope landing screen -->
   <section class="envelope-intro" id="envelopeIntro" aria-label="Wedding invitation envelope">
     <div class="intro-frame"></div>
     <div class="intro-content">
-      <p class="top-label">A WEDDING INVITATION</p>
+      <p class="top-label" data-i18n="topLabel">A WEDDING INVITATION</p>
       <div class="diamond-rule"><span></span></div>
       <p class="devanagari">शुभ विवाह</p>
-      <h1 class="invited-script">You're Invited</h1>
-      <p class="intro-subtitle">A Celebration of Love &amp; Togetherness</p>
+      <h1 class="invited-script" data-i18n="invited">You're Invited</h1>
+      <p class="intro-subtitle" data-i18n="introSubtitle">A Celebration of Love &amp; Togetherness</p>
 
-      <button class="envelope-hit-area" id="openEnvelopeBtn" aria-label="Open wedding invitation">
+      <button class="envelope-hit-area" id="openEnvelopeBtn" aria-label="Open wedding invitation" data-i18n-aria="openInvitation">
         <span class="envelope-wrap">
           <span class="letter-preview">
             <span class="preview-temple">⌂</span>
-            <span class="preview-label">YOU'RE CORDIALLY INVITED</span>
-            <span class="preview-names">Swayambhu <i>&amp;</i> Manisha</span>
+            <span class="preview-label" data-i18n="previewLabel">YOU'RE CORDIALLY INVITED</span>
+            <span class="preview-names" data-i18n="previewNames">Swayambhu <i>&amp;</i> Manisha</span>
             <span class="diamond-rule small"><span></span></span>
-            <span class="preview-date">MANGSIR 25 · 2083 B.S.</span>
+            <span class="preview-date" data-i18n="previewDate">MANGSIR 25 · 2083 B.S.</span>
           </span>
           <span class="envelope-back"></span>
           <span class="envelope-left"></span>
@@ -40,13 +44,13 @@
           <span class="envelope-stitch"></span>
         </span>
       </button>
-      <button class="tap-open" id="tapOpen">Tap to Open Invitation <span>↓</span></button>
-      <p class="bottom-motto"><i>Two hearts. Two families. One beautiful beginning.</i></p>
+      <button class="tap-open" id="tapOpen"><span data-i18n="tapOpen">Tap to Open Invitation</span> <span>↓</span></button>
+      <p class="bottom-motto"><i data-i18n="motto">Two hearts. Two families. One beautiful beginning.</i></p>
     </div>
   </section>
 
   <main id="invitationContent">
-    <div class="language-pill">अ / A &nbsp; English</div>
+
     <section class="hero" id="home">
       <div class="hero-frame"></div>
       <div class="mandala" aria-hidden="true"></div>
@@ -57,64 +61,64 @@
         </svg>
       </div>
       <p class="devanagari hero-devanagari">शुभ विवाह</p>
-      <p class="hero-kicker">TOGETHER WITH OUR FAMILIES</p>
-      <div class="couple-names"><span>Swayambhu</span><i>&amp;</i><span>Manisha</span></div>
+      <p class="hero-kicker" data-i18n="heroKicker">TOGETHER WITH OUR FAMILIES</p>
+      <div class="couple-names"><span data-i18n="groomName">Swayambhu</span><i>&amp;</i><span data-i18n="brideName">Manisha</span></div>
       <div class="family-names">
-        <span>Kunwar</span><span>Kunwar</span>
+        <span data-i18n="familySurname">Kunwar</span><span data-i18n="familySurname">Kunwar</span>
       </div>
-      <p class="hero-message">joyfully invite you to celebrate our wedding</p>
+      <p class="hero-message" data-i18n="heroMessage">joyfully invite you to celebrate our wedding</p>
       <div class="diamond-rule"><span></span></div>
-      <p class="save-date">SAVE THE DATE</p>
-      <p class="date-large">Mangsir 25, 2083 BS</p>
-      <p class="hero-scroll">OUR CELEBRATION AWAITS <span>↓</span></p>
+      <p class="save-date" data-i18n="saveDate">SAVE THE DATE</p>
+      <p class="date-large" data-i18n="dateLarge">Mangsir 25, 2083 BS</p>
+      <p class="hero-scroll"><span data-i18n="heroScroll">OUR CELEBRATION AWAITS</span> <span>↓</span></p>
       <div class="diya diya-left">♧</div><div class="diya diya-right">♧</div>
     </section>
 
     <section class="story section reveal">
-      <p class="section-kicker">A CELEBRATION OF LOVE</p>
-      <h2>Two hearts, one beautiful journey.</h2>
-      <p class="body-copy">With the love and blessings of our families, we joyfully invite you to join us as we begin a new chapter together. Your presence will make our celebration truly memorable.</p>
+      <p class="section-kicker" data-i18n="storyKicker">A CELEBRATION OF LOVE</p>
+      <h2 data-i18n="storyTitle">Two hearts, one beautiful journey.</h2>
+      <p class="body-copy" data-i18n="storyCopy">With the love and blessings of our families, we joyfully invite you to join us as we begin a new chapter together. Your presence will make our celebration truly memorable.</p>
       <div class="family-grid">
-        <article><small>THE GROOM</small><h3>Swayambhu Kunwar</h3><p>Son of Late Tek Nar Singh Kunwar<br>&amp; Mrs. Ishwari Kunwar</p></article>
+        <article><small data-i18n="groomLabel">THE GROOM</small><h3 data-i18n="groomFull">Swayambhu Kunwar</h3><p data-i18n="groomParents">Son of Late Tek Nar Singh Kunwar<br>&amp; Mrs. Ishwari Kunwar</p></article>
         <div class="ampersand">&amp;</div>
-        <article><small>THE BRIDE</small><h3>Manisha Kunwar</h3><p>Daughter of Mr. Dhruv Kunwar<br>&amp; Mrs. Sabitri Raskota (Kunwar)</p></article>
+        <article><small data-i18n="brideLabel">THE BRIDE</small><h3 data-i18n="brideFull">Manisha Kunwar</h3><p data-i18n="brideParents">Daughter of Mr. Dhruv Kunwar<br>&amp; Mrs. Sabitri Raskota (Kunwar)</p></article>
       </div>
     </section>
 
     <section class="events section reveal" id="details">
-      <p class="section-kicker">SAVE THE DATES</p>
-      <h2>Wedding Celebrations</h2>
+      <p class="section-kicker" data-i18n="eventsKicker">SAVE THE DATES</p>
+      <h2 data-i18n="eventsTitle">Wedding Celebrations</h2>
       <div class="event-grid">
         <article class="event-card">
           <span class="event-symbol">✧</span>
-          <p class="event-kicker">THE WEDDING CEREMONY</p>
-          <h3>Friday, 25 Mangsir 2083 B.S.</h3>
-          <p class="event-time">10:15 AM onwards</p>
+          <p class="event-kicker" data-i18n="weddingLabel">THE WEDDING CEREMONY</p>
+          <h3 data-i18n="weddingDate">Friday, 25 Mangsir 2083 B.S.</h3>
+          <p class="event-time" data-i18n="weddingTime">10:15 AM onwards</p>
           <div class="event-divider"></div>
           <h4>Mount Kailash Resort</h4>
           <p>Lakeside, Pokhara</p>
-          <a href="https://www.google.com/maps/search/?api=1&query=Mount+Kailash+Resort+Lakeside+Pokhara" target="_blank" rel="noreferrer">VIEW LOCATION ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Mount+Kailash+Resort+Lakeside+Pokhara" target="_blank" rel="noreferrer" data-i18n="viewLocation">VIEW LOCATION ↗</a>
         </article>
         <article class="event-card">
           <span class="event-symbol">✧</span>
-          <p class="event-kicker">RECEPTION &amp; FEAST</p>
-          <h3>Sunday, 27 Mangsir 2083 B.S.</h3>
-          <p class="event-time">3:00 PM – 6:00 PM</p>
+          <p class="event-kicker" data-i18n="receptionLabel">RECEPTION &amp; FEAST</p>
+          <h3 data-i18n="receptionDate">Sunday, 27 Mangsir 2083 B.S.</h3>
+          <p class="event-time" data-i18n="receptionTime">3:00 PM – 6:00 PM</p>
           <div class="event-divider"></div>
           <h4>Galaxy Banquet</h4>
           <p>Birauta, Pokhara-17</p>
-          <a href="https://www.google.com/maps/search/?api=1&query=Galaxy+Banquet+Birauta+Pokhara" target="_blank" rel="noreferrer">VIEW LOCATION ↗</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Galaxy+Banquet+Birauta+Pokhara" target="_blank" rel="noreferrer" data-i18n="viewLocation">VIEW LOCATION ↗</a>
         </article>
       </div>
     </section>
 
     <section class="closing section reveal">
       <div class="closing-ornament">❧</div>
-      <p class="closing-script">Your presence is our present</p>
-      <h2>We can't wait to celebrate with you.</h2>
-      <p class="body-copy">With warm regards,<br><strong>Ishwari Kunwar &amp; the Kunwar Family</strong></p>
+      <p class="closing-script" data-i18n="closingScript">Your presence is our present</p>
+      <h2 data-i18n="closingTitle">We can't wait to celebrate with you.</h2>
+      <p class="body-copy" data-i18n="closingCopy">With warm regards,<br><strong>Ishwari Kunwar &amp; the Kunwar Family</strong></p>
       <div class="diamond-rule"><span></span></div>
-      <p class="footer-note">MADE WITH LOVE · POKHARA, NEPAL</p>
+      <p class="footer-note" data-i18n="footerNote">MADE WITH LOVE · POKHARA, NEPAL</p>
     </section>
   </main>
 

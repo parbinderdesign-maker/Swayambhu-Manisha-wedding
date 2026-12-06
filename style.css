@@ -123,3 +123,19 @@ main{width:100%;margin:0;background:var(--paper2);position:relative}
  .language-pill{padding:9px 13px;font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Bilingual language switcher */
+.language-switcher{position:fixed;top:16px;right:16px;z-index:50;display:flex;gap:3px;padding:4px;border:1px solid #d8c9a8;border-radius:30px;background:#fffdf7eF;box-shadow:0 4px 16px #4b382214;backdrop-filter:blur(8px)}
+.language-option{border:0;border-radius:24px;padding:8px 13px;background:transparent;color:#765c49;font:500 12px Inter,sans-serif;cursor:pointer}
+.language-option.active{background:#742239;color:#fff}
+html.nepali body{font-family:'Noto Sans Devanagari',sans-serif}
+html.nepali .hero-kicker,html.nepali .save-date,html.nepali .hero-scroll,html.nepali .section-kicker,html.nepali .event-kicker,html.nepali .footer-note{letter-spacing:0}
+html.nepali .couple-names{font-family:'Noto Sans Devanagari',sans-serif;font-weight:500;font-size:clamp(38px,7vw,76px)}
+html.nepali .couple-names i{font-family:'Cormorant Garamond',serif}
+html.nepali .family-names,html.nepali .hero-message,html.nepali .date-large,html.nepali .section h2,html.nepali .family-grid h3,html.nepali .event-card h3,html.nepali .event-card h4{font-family:'Noto Sans Devanagari',sans-serif}
+html.nepali .invited-script,html.nepali .closing-script{font-family:'Noto Sans Devanagari',sans-serif;font-weight:600}
+html.nepali .preview-names{font-family:'Noto Sans Devanagari',sans-serif;font-size:clamp(19px,3vw,27px)}
+html.nepali .preview-names i{font-family:'Cormorant Garamond',serif}
+html.nepali .bottom-motto{font-family:'Noto Sans Devanagari',sans-serif;font-size:14px}
+html.nepali .tap-open{font-family:'Noto Sans Devanagari',sans-serif}
+@media(max-width:650px){.language-switcher{top:10px;right:10px}.language-option{padding:7px 10px;font-size:11px}}
